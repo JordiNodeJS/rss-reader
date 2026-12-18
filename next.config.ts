@@ -2,6 +2,11 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
+    // Sin optimización: con el comodín de abajo, /_next/image era un proxy
+    // abierto que cualquiera podía usar contra el cupo de Vercel. Las
+    // imágenes de artículos y los PNG locales del tutorial se sirven a
+    // tamaño completo.
+    unoptimized: true,
     // Allow external images from any HTTPS host used by RSS feeds.
     // Using a wildcard is acceptable for a local/offline RSS reader but can be
     // narrowed to specific hostnames for production deployments.
