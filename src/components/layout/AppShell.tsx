@@ -229,10 +229,6 @@ const ORGANIZED_FEEDS: FeedCategory[] = [
         ],
       },
       {
-        name: "Público",
-        sections: [{ name: "Portada", url: "https://www.publico.es/rss/" }],
-      },
-      {
         name: "La Marea",
         sections: [{ name: "Portada", url: "https://www.lamarea.com/feed/" }],
       },
@@ -241,27 +237,8 @@ const ORGANIZED_FEEDS: FeedCategory[] = [
         sections: [{ name: "Portada", url: "https://www.newtral.es/feed/" }],
       },
       {
-        name: "Cuarto Poder",
-        sections: [
-          { name: "Portada", url: "https://www.cuartopoder.es/feed/" },
-        ],
-      },
-      {
-        name: "CTXT Contexto",
-        sections: [{ name: "Portada", url: "https://ctxt.es/es/rss/ctxt.xml" }],
-      },
-      {
         name: "Kaos en la Red",
         sections: [{ name: "Portada", url: "https://kaosenlared.net/feed/" }],
-      },
-      {
-        name: "RTVE Noticias",
-        sections: [
-          {
-            name: "Portada",
-            url: "https://www.rtve.es/rss/temas_noticias.xml",
-          },
-        ],
       },
     ],
   },
@@ -336,12 +313,6 @@ const ORGANIZED_FEEDS: FeedCategory[] = [
         sections: [{ name: "All", url: "https://www.vox.com/rss/index.xml" }],
       },
       {
-        name: "The Independent",
-        sections: [
-          { name: "World", url: "http://www.independent.co.uk/news/world/rss" },
-        ],
-      },
-      {
         name: "Al Jazeera",
         sections: [
           { name: "All", url: "https://www.aljazeera.com/xml/rss/all.xml" },
@@ -402,7 +373,7 @@ const ORGANIZED_FEEDS: FeedCategory[] = [
         sections: [
           {
             name: "All",
-            url: "https://mondiplo.com/local/cache-rss/local.xml",
+            url: "https://mondiplo.com/spip.php?page=backend",
           },
         ],
       },
